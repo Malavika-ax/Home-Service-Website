@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<style>
+
+*{
+  margin:0px;
+  padding:0px;
+}
+html,body{
+     scroll-behavior: smooth;
+     background-color:rgb(226, 226, 226) ;
+}
+.nav{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    /* height: 50px; */
+    /* width:205vh; */
+    background-color: rgb(59, 55, 55);
+    padding:10px 20px;
+}
+.nav a{
+  text-decoration: none;
+  color:inherit;
+}
+.nav ul li{
+   display: inline;
+    list-style-type: none;
+    justify-content: space-around;
+    /* background-color: rgb(160, 148, 148); */
+    padding: 10px;
+    margin:10px;
+}
+.logo{
+  /* transform:none; */
+  margin-right:40px;
+  font-size: 30px;
+  font-weight: bold;
+  color:rgb(252, 255, 255);
+}
+.navi button{
+  padding:10px;
+  background-color: rgb(80, 81, 85);
+  border: none;
+  border-radius: 10px;
+  color: rgb(255, 255, 255);
+  font-size: 20px;
+  text-decoration: none;
+}
+.profile button{
+  padding:10px;
+  background-color:rgb(80, 81, 85);
+  border: none;
+  border-radius: 10px;
+  color: rgb(255, 255, 255);
+  font-size: 20px;
+  text-decoration: none;
+}
+.nav button:hover{
+  transform: scale(1.1);
+  background-color: rgb(216, 185, 45);
+  color: white;
+}
+
+/* services */
+.popular{
+  text-align: left;
+  margin-left:30px;
+  font-size: 30px;
+  font-weight: bold;
+  color:rgb(80, 81, 85);
+}
+.services{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+.servicecard{
+  background-color: rgb(204, 192, 192);
+  padding: 20px;
+  border-radius:10px;
+  border:none;
+  margin:10px;
+  text-align: center;
+}
+.servicecard button,.servicecard a{
+  padding:10px;
+  text-decoration: none;
+  font-size: 20px;
+  /* background-color: rgb(53, 84, 221); */
+  border:none;
+  margin-top:30px;
+}
+.servicecard img{
+  width:100%;
+  height:200px;
+  border-radius:10px;
+  font-size:20px;
+}
+.servicecard h3{
+  font-size: 30px;
+  margin-top: 10px;
+}
+.servicecard p{
+  font-size:20px;
+  margin-top:10px;
+  text-align:left;
+  color:rgb(124, 107, 107);
+}
+.servicecard button:hover,.servicecard a:hover{
+  transform: scale(1.1);
+  background-color: rgb(55, 88, 177);
+  color:white;
+}
+
+/* search */
+.search{
+  text-align: center;
+  padding: 20px;
+}
+.searchbar{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.searchbar input{
+  padding: 10px;
+  border: none;
+  border-radius: 10px 0 0 10px;
+  width: 300px;
+  background-color: rgb(238, 234, 219);
+}
+.searchbar button{
+  padding: 10px;
+  background-color: rgb(80, 81, 85);
+  border: none;
+  border-radius: 0 10px 10px 0;
+  color: aliceblue;
+}
+.srch:hover{
+  background-color:black;
+}
+
+/* hero section */
+.marq{
+    text-align: center;
+    padding:20px;
+    background-color: rgb(202, 201, 197);
+    margin-top: 10px;
+    font-size: 20px;
+    margin:20px;
+}
+.marq h1{
+    animation-name: movement;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+}
+ @keyframes movement{
+  0%{
+     transform:translateY(0px);
+    }
+  50%{
+     transform: translateY(20px);
+    }
+  100%{
+      transform: translateY(0px);
+    }
+}
+</style>
+
+</head>
+<body>
+
+    <nav class="nav">
+            <h2 class="logo">🛖FIXORA</h2>
+        <ul class="navi">
+            <li><button><a href="web.html">Home</a></button></li>
+            <li><button><a href="about.html">About</a></button></li>
+            <li><button><a href="service.html">Services</a></button></li>
+            <li><button><a href="booking.html">My Bookings</a></button></li>
+         </ul>
+        <div class="profile">
+            <button><a href="profile.html"><i class="fa-regular fa-circle-user"></i>Profile</a></button>
+        </div>
+    </nav>
+    
+    <marquee class="marq" behavior="alternate" direction="up" scrollamount="5" background-color="rgb(202, 201, 197)">
+        <h1>Our services <br>
+        Plumbing, Electrical, Cleaning, AC Repair,<br> Home Maintenance, and more! <br></h1>
+    </marquee>
+
+    <div class="search">
+        <h2>Find a Service</h2>
+        <div class="searchbar">
+            <input type="text" placeholder="Search for services...">
+            <button class="srch"><i class="fa-solid fa-magnifying-glass"></i>search</button>
+        </div>
+    </div>
+
+    <section>
+        <h2 class="popular">Popular Services</h2>
+        <div class="services">
+            <div class="servicecard">
+                <img src="plumbing.jpg" alt="Plumbing">
+                <h3><i class="fa-solid fa-wrench"></i>Plumbing</h3>
+                <p>Fix leaks, install pipes, and handle emergency bathroom issues.</p>
+                <h2>$50/hr  <span style="margin-left: 80px; color:#F4A261">4.9⭐</span></h2>
+                <button><a href="booking.html">Book Now</a></button>
+            </div>
+            <div class="servicecard">
+                <img src="electrical.jpg" alt="Electrical">
+                <h3><i class="fa-solid fa-bolt"></i>Electrical</h3>
+                <p>Electrical wiring, lighting, appliance installation, and troubleshooting.</p>
+                <h2>$40/hr <span style="margin-left: 80px; color:#F4A261">4.8⭐</span></h2>
+                <button><a href="booking.html">Book Now</a></button>
+            </div>
+            <div class="servicecard">
+                <img src="cleaning.jpg" alt="Cleaning">
+                <h3><i class="fa-solid fa-broom"></i>Cleaning</h3>
+                <p>Home deep cleaning, regular maintenance, and move-out sanitization.</p>
+                <h2>$30/hr  <span style="margin-left: 80px; color:#F4A261">4.5⭐</span></h2>
+                <button><a href="booking.html">Book Now</a></button>
+            </div>
+            <div class="servicecard">
+                <img src="repair.jpg" alt="Repair">
+                <h3><i class="fa-solid fa-tools"></i> AC Repair</h3>
+                <p>Cooling system diagnosis, maintenance, and quick repair support.</p>
+                <h2>$25/hr  <span style="margin-left: 80px; color:#F4A261">3.8⭐</span></h2>
+                <button><a href="booking.html">Book Now</a></button>
+            </div>
+             <div class="servicecard">
+                <img src="cleaning.jpg" alt="Cleaning">
+                <h3><i class="fa-solid fa-broom"></i>Cleaning</h3>
+                <p>Home deep cleaning, regular maintenance, and move-out sanitization.</p>
+                <h2>$30/hr  <span style="margin-left: 80px; color:#F4A261">4.5⭐</span></h2>
+                <button><a href="booking.html">Book Now</a></button>
+            </div>
+            <div class="servicecard">
+                <img src="repair.jpg" alt="Repair">
+                <h3><i class="fa-solid fa-tools"></i> AC Repair</h3>
+                <p>Cooling system diagnosis, maintenance, and quick repair support.</p>
+                <h2>$25/hr  <span style="margin-left: 80px; color:#F4A261">3.8⭐</span></h2>
+                <button><a href="booking.html">Book Now</a></button>
+            </div>
+        </div>
+    </section>
+
+     <script src="script.js"></script>
+</body>
+</html>

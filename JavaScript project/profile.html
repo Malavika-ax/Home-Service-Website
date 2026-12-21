@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+
+<style>
+
+*{
+  margin:0px;
+  padding:0px;
+}
+html,body{
+     scroll-behavior: smooth;
+     background-color:rgb(226, 226, 226) ;
+}
+.nav{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    /* height: 50px; */
+    /* width:205vh; */
+    background-color: rgb(59, 55, 55);
+    padding:10px 20px;
+}
+.nav a{
+  text-decoration: none;
+  color:inherit;
+}
+.nav ul li{
+   display: inline;
+    list-style-type: none;
+    justify-content: space-around;
+    /* background-color: rgb(160, 148, 148); */
+    padding: 10px;
+    margin:10px;
+}
+.logo{
+  /* transform:none; */
+  margin-right:40px;
+  font-size: 30px;
+  font-weight: bold;
+  color:rgb(252, 255, 255);
+}
+.navi button{
+  padding:10px;
+  background-color: rgb(80, 81, 85);
+  border: none;
+  border-radius: 10px;
+  color: rgb(255, 255, 255);
+  font-size: 20px;
+  text-decoration: none;
+}
+
+/* login  */
+.profile button{
+  padding:10px;
+  background-color:rgb(80, 81, 85);
+  border: none;
+  border-radius: 10px;
+  color: rgb(255, 255, 255);
+  font-size: 20px;
+  text-decoration: none;
+}
+.nav button:hover{
+  transform: scale(1.1);
+  background-color: rgb(216, 185, 45);
+  color: white;
+}
+
+/* login page  */
+.login{
+ background-color: rgb(204, 192, 192);
+  padding: 20px;
+  border-radius:10px;
+  border:none;
+  margin-top:80px;
+  height: fit-content;
+  max-width:400px;
+  /* margin:30px; */
+  transform: translateX(400px);
+}
+.login h2{
+    font-size: 30px;
+    text-align: left;
+}
+input{
+    padding: 10px;
+    border-radius: 5px;
+    border:none;
+    margin:10px;
+    width: 300px;
+}
+.login button{
+    /* text-align: center; */
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 20px;
+    border:none;
+    background-color: blue;
+    color:white;
+    transform: translateX(150px);
+    margin-top: 10px;
+}
+</style>
+</head>
+<body>
+    
+       <nav class="nav">
+            <h2 class="logo">🛖FIXORA</h2>
+        <ul class="navi">
+            <li><button><a href="web.html">Home</a></button></li>
+            <li><button><a href="about.html">About</a></button></li>
+            <li><button><a href="service.html">Services</a></button></li>
+            <li><button><a href="booking.html">My Bookings</a></button></li>
+         </ul>
+        <div class="profile">
+            <button><a href="profile.html"><i class="fa-regular fa-circle-user"></i>Profile</a></button>
+        </div>
+    </nav>
+
+    <div class="login">
+        <h2>User name </h2>
+        <input id="user1" type="name" placeholder="Enter your name" required>
+        <h2> Confirm User name </h2>
+        <input  id="user2" type="name" placeholder="Enter your name" required>
+        <h2>Password</h2>
+        <input id="pass1" type="password" required placeholder="Enter your password"><br>
+        <h2> Confirm Password</h2>
+        <input id="pass2" type="password" required placeholder="Enter your password"><br>
+
+        <button>Submit</button>
+    </div>
+
+     <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<style>
+
+*{
+  margin:0px;
+  padding:0px;
+}
+html,body{
+     scroll-behavior: smooth;
+     background-color:rgb(226, 226, 226) ;
+}
+.nav{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    /* height: 50px; */
+    /* width:205vh; */
+    background-color: rgb(59, 55, 55);
+    padding:10px 20px;
+}
+.nav a{
+  text-decoration: none;
+  color:inherit;
+}
+.nav ul li{
+   display: inline;
+    list-style-type: none;
+    justify-content: space-around;
+    /* background-color: rgb(160, 148, 148); */
+    padding: 10px;
+    margin:10px;
+}
+.logo{
+  /* transform:none; */
+  margin-right:40px;
+  font-size: 30px;
+  font-weight: bold;
+  color:rgb(252, 255, 255);
+}
+.navi button{
+  padding:10px;
+  background-color: rgb(80, 81, 85);
+  border: none;
+  border-radius: 10px;
+  color: rgb(255, 255, 255);
+  font-size: 20px;
+  text-decoration: none;
+}
+.profile button{
+  padding:10px;
+  background-color: rgb(80, 81, 85);
+  border: none;
+  border-radius: 10px;
+  color: rgb(255, 255, 255);
+  font-size: 20px;
+  text-decoration: none;
+}
+.nav button:hover{
+  transform: scale(1.1);
+  background-color: rgb(216, 185, 45);
+  color: white;
+}
+
+/* booking form */
+.bform {
+    max-width: 700px;
+    /* max-height:500px; */
+    margin: 50px auto;
+    padding: 20px;
+    border: none;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+}
+label{
+    font-weight: bold;
+    font-size:20px;
+    font:"inherit";
+    margin-left:10px;
+}
+input, select, textarea{
+    width:90%;
+    padding: 10px;
+    margin:5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+/* booking form button */
+.booknow{
+    width:fit-content;
+    transform:translateX(320px);
+    color:white;
+    background-color:blue;
+    font-size:20px;
+    cursor:pointer;
+}
+.booknow:hover{
+    background-color:rgb(216, 185, 45) ;
+    color:white;
+}
+ 
+/* my bookings */
+.book h3{
+    font-size:24px;
+    margin-bottom:10px;
+    color:rgb(80, 81, 85);
+    margin-left:10px;
+}
+/* status updates */
+/* #booklist{
+    margin-left: 10px;
+    background-color: white;
+    width: fit-content;
+    height: fit-content;
+    padding: 10px;
+    text-align: left;
+
+} */
+.bookbtns{
+    display:flex;
+    justify-content: center;
+    gap:10px;
+    margin:20px 0;
+}
+.bookings{
+    padding:10px 18px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+.bookings:hover{
+    background-color:rgb(216, 185, 45) ;
+    color: white;
+}
+/* .bookings.active{
+    background-color: rgb(59, 55, 55) ;
+} */
+/* Booking Card */
+.bookcard{
+    width:400px;
+    margin:15px 0;
+    padding:20px;
+    background-color:white;
+    border-radius:10px;
+    border:1px solid #ddd;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+.bookcard h3{
+    color:rgb(59, 55, 55);
+    margin-bottom:15px;
+    font-size:22px;
+}
+
+.bookcard p{
+    margin:8px 0;
+    font-size:16px;
+}
+/* Booking Status */
+.bookstatus{
+    display:inline-block;
+    padding:8px 15px;
+    margin-top:10px;
+    border-radius:20px;
+    font-weight:bold;
+    font-size:14px;
+}
+/* Pending */
+.bookstatus.pending{
+    background-color:#fff3cd;
+    color:#856404;
+    border:1px solid #ffe69c;
+}
+/* Upcoming */
+.bookstatus.upcoming{
+    background-color:#cfe2ff;
+    color:#084298;
+    border:1px solid #9ec5fe;
+}
+/* Completed */
+.bookstatus.completed{
+    background-color:#d1e7dd;
+    color:#0f5132;
+    border:1px solid #a3cfbb;
+}
+/* Active Filter Button */
+.bookings.active{
+    background-color:rgb(59, 55, 55);
+    color:white;
+}
+</style>
+
+</head>
+<body>
+    
+    <nav class="nav">
+            <h2 class="logo">🛖FIXORA</h2>
+        <ul class="navi">
+            <li><button><a href="web.html">Home</a></button></li>
+            <li><button><a href="about.html">About</a></button></li>
+            <li><button><a href="service.html">Services</a></button></li>
+            <li><button><a href="booking.html">My Bookings</a></button></li>
+         </ul>
+        <div class="profile">
+            <button><a href="profile.html"><i class="fa-regular fa-circle-user"></i>Profile</a></button>
+        </div>
+    </nav>
+
+<form class="bform">
+    <fieldset>
+        <legend align="center" style="font-size: 24px;">Book a Service</legend>
+        <label for="service">Select a Service:</label>
+        <select id="service" name="service" required>
+            <option value="plumbing">Plumbing</option>
+            <option value="electrical">Electrical</option>
+            <option value="cleaning">Cleaning</option>
+            <option value="repair">Repair</option>
+        </select><br><br>
+        <label for="provider">Select a Provider:</label>
+        <select id="provider" name="provider">
+            <option value="provider1">Provider 1</option>
+            <option value="provider2">Provider 2</option>
+            <option value="provider3">Provider 3</option>
+        </select><br><br>
+        <label for="date">Select a Date:</label>
+        <input type="date" id="date" name="date" required><br><br>
+        <label for="time">Select a Time:</label>
+        <input type="time" id="time" name="time" required><br><br>
+        <label for="name">Your Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required><br><br>
+        <label for="address">Enter Address:</label>
+        <textarea type="text" id="address" name="address"  rows="3" placeholder="Enter Service address" required></textarea><br><br>
+        <label for="contact">Contact Number:</label>
+        <input type="text" id="contact" name="contact" placeholder="Enter your contact number" required><br><br>
+        <label for="notes"> Notes:</label>
+        <textarea id="notes" name="notes" placeholder="Enter any special requirements"></textarea><br><br>
+        <input  class=" booknow" type="submit" value="Book Now">  
+    </fieldset>
+</form>
+
+<div class="book">
+    <h3>My Bookings</h3>
+    <div class="bookbtns">
+        <button class="bookings active" data-status="all">All</button>
+         <button class="bookings" data-status="pending">🟡Pending</button>
+          <button class="bookings" data-status="upcoming">🔵Upcoming</button>
+           <button class="bookings" data-status="completed">🟢Completed</button>
+    </div>
+    <div id="booklist">
+        No Bookings available.
+    </div>
+</div>
+
+ <script src="script.js"></script>
+</body>
+</html>

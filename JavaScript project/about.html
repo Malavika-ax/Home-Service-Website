@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<style>
+
+*{
+  margin:0px;
+  padding:0px;
+}
+html,body{
+     scroll-behavior: smooth;
+     background-color:rgb(226, 226, 226) ;
+}
+.nav{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    /* height: 50px; */
+    /* width:205vh; */
+    background-color: rgb(59, 55, 55);
+    padding:10px 20px;
+}
+.nav a{
+  text-decoration: none;
+  color:inherit;
+}
+.nav ul li{
+   display: inline;
+    list-style-type: none;
+    justify-content: space-around;
+    /* background-color: rgb(160, 148, 148); */
+    padding: 10px;
+    margin:10px;
+}
+.logo{
+  /* transform:none; */
+  margin-right:40px;
+  font-size: 30px;
+  font-weight: bold;
+  color:rgb(252, 255, 255);
+}
+.navi button{
+  padding:10px;
+  background-color: rgb(80, 81, 85);
+  border: none;
+  border-radius: 10px;
+  color: rgb(255, 255, 255);
+  font-size: 20px;
+  text-decoration: none;
+}
+.profile button{
+  padding:10px;
+  background-color: rgb(80, 81, 85);
+  border: none;
+  border-radius: 10px;
+  color: rgb(255, 255, 255);
+  font-size: 20px;
+  text-decoration: none;
+}
+.nav button:hover{
+  transform: scale(1.1);
+  background-color: rgb(216, 185, 45);
+  color: white;
+}
+
+/* hero section  */
+.marq{
+   max-width:1500px;
+   max-height: 500px;
+   align-items: center;
+   text-align: center;
+   background:linear-gradient(rgb(150, 150, 146),rgb(0, 0, 0));
+   margin-top: 10px;
+   padding: 20px;
+   color:wheat;
+
+}
+
+/* home image  */
+.home{
+    display:grid;
+    grid-template-columns: repeat(2,1fr);
+}
+.homeimg{
+    margin-top: 30px;
+    margin-left: 70px;
+    /* margin: 50px; */
+    border-radius:30px;
+}
+.why{
+    padding: 20px;
+    margin-top: 30px;
+    margin-left: 40px;
+    height: 300px;
+    width:400px;
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    border: none;
+    border-radius: 30px;
+}
+.why h3{
+    font-size: 50px;
+    margin-top: 90px;
+    text-align: left;
+    color: rgb(80, 81, 85);
+}
+.why h3,.why p{
+    padding: 50 0px;
+}
+.why p{
+    font-size: 30px;
+    /* text-align: center; */
+    margin-top: 10px;
+    text-align: start;
+}
+/* available */
+.available{
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    top:20px;
+    position:relative;
+    align-items: center;
+
+}
+.avail{
+  background-color: rgb(204, 192, 192);
+  padding: 10px;
+  border-radius:10px;
+  border:none;
+  margin:10px;
+}
+
+/* about */
+.about{
+    margin:50px;
+    text-align: center;
+}
+.about p{
+    font-size: 30px;
+}
+
+/* footer  */
+.footer{
+  background-color:black;
+  color:white;
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:40px;
+  padding:40px;
+  align-items:start;
+  margin-top:20px;
+}
+.links a{
+  font-size: 20px;
+  margin-right:10px;
+}
+.footer h3,.footer p,.footer a{
+  margin-top:10px;
+}
+.footer i{
+  font-size: 20px;
+  margin-right:10px;
+  color:white;
+}
+.footer i:hover{
+  color:red;
+  transform:scale(1.1);
+  transition:0.5s;
+}
+
+/* copyright */
+.copyright{
+  text-align:center;
+  padding:20px;
+  /* background-color: rgb(0, 0, 0); */
+  color:gray;
+  font-size:15px;
+  background-color: black;
+}
+
+</style>
+</head>
+<body>
+    
+<nav class="nav">
+            <h2 class="logo">🛖FIXORA</h2>
+        <ul class="navi">
+            <li><button><a href="web.html">Home</a></button></li>
+            <li><button><a href="about.html">About</a></button></li>
+            <li><button><a href="service.html">Services</a></button></li>
+            <li><button><a href="booking.html">My Bookings</a></button></li>
+         </ul>
+        <div class="profile">
+            <button><a href="profile.html"><i class="fa-regular fa-circle-user"></i>Profile</a></button>
+        </div>
+    </nav>
+
+    <div class="marq" behavior="alternate" direction="up" scrollamount="5" background-color="rgb(202, 201, 197)">
+        <h1>About FIXORA <br>
+        Making Home Services Simple & Reliable<br></h1>
+    </div>
+ 
+    <div class="home">
+     <div class="homeimg">
+        <img src="home pic.png" height="350px" width="400px">
+     </div>
+     <div class="why">
+        <h3>Why We Are?</h3>
+        <p>Fixora connects customers<br>
+        with trusted proffessionals<br>
+        for everyd home needs.</p>
+     </div>
+    </div> 
+
+    <h2>Why Choose Fixora</h2>
+    
+    <div class="available">
+        <div class="avail"><h3>🛡️Trusted Platform</h3>
+        <p>Verified service provider</p></div>
+       <div class="avail"><h3>⚡Quick Connect</h3>
+        <p>Rapid response time</p></div>
+        <div class="avail"><h3>💰Transparent</h3>
+        <p>Direct negotiation</p></div>
+        <div class="avail"><h3>🕐24/7 Support</h3>
+        <p>Always available</p></div>
+        <div class="avail"><h3>🗺️5+ cities</h3>
+        <p>Certain area covered</p></div>
+    </div>
+   
+     <div class="about">
+        <h2>Our Mission <br></h2>
+        <p>Making professional home services easire<br>
+        for everyone</p>
+    </div>
+
+    <footer>
+        <div class="footer">
+            <div class="content">
+                <h2 >🛖FIXORA</h2>
+                <p>Your trusted partner for home services. Quality, reliability, and customer satisfaction guaranteed.</p>
+                <p>  <i class="fa-brands fa-facebook-f"></i>
+                     <i class="fa-brands fa-twitter"></i>
+                     <i class="fa-brands fa-instagram"></i>
+                     <i class="fa-brands fa-youtube"></i>
+                     <i class="fa-brands fa-linkedin-in"></i></p>
+            </div>
+            <div class="links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="web.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="service.html">Services</a></li>
+                    <li><a href="booking.html">My Bookings</a></li>
+                </ul>
+            </div>
+            <div class="foot">
+                  <h3>SUBSCRIBE</h3>
+                  <p>Receive Updates, Hot Deals, Discounts Sent Straight To Your Inbox Daily.</p>
+                  <p>Receive Updates, Hot Deals, Discounts Sent Straight To Your Inbox Daily.</p>
+                  <p>Receive Updates, Hot Deals, Discounts Sent Straight To Your Inbox Daily.</p>
+            </div>
+            <div class="contact">
+                <h3>Contact Us</h3>
+                <p>Email: fixora@gmail.com</p>
+                <p>Phone: +1 (123) 456-7890</p>
+            </div>
+        </div>
+  
+           <div class="copyright">
+               Copyright ©2026 All Rights Reserved | Designed By Malavika
+           </div>
+    </footer>
+
+     <script src="script.js"></script>
+</body>
+</html>
